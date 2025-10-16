@@ -1,0 +1,123 @@
+{
+  "users_data": [
+    {
+      "id": "1760620736128",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "43",
+      "email": "z.hakobyan@gmail.com",
+      "userName": "qwe",
+      "password": "111"
+    },
+    {
+      "id": "1760620751969",
+      "firstName": "wswee",
+      "lastName": "wewe",
+      "age": "23",
+      "email": "michael.williams@x.dummyjson.com",
+      "userName": "wew",
+      "password": "wewe"
+    },
+    {
+      "id": "1760621325673",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "21",
+      "email": "emily.johnson@x.dummyjson.com",
+      "userName": "12",
+      "password": "12"
+    },
+    {
+      "id": "1760622777854",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "90",
+      "phoneNumber": "12121",
+      "email": "z.hakobyan@gmail.com",
+      "userName": "qwe",
+      "password": "111"
+    },
+    {
+      "id": "1760623657727",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "76",
+      "phoneNumber": "65",
+      "email": "ghy@x.dummyjson.com",
+      "userName": "uyy",
+      "password": "122"
+    },
+    {
+      "id": "1760623781020",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "09",
+      "phoneNumber": "0999",
+      "email": "a@GMAIL.com",
+      "userName": "po",
+      "password": "111"
+    },
+    {
+      "id": "1760623829407",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "87",
+      "phoneNumber": "43",
+      "email": "w@gmail.com",
+      "userName": "uy",
+      "password": "122"
+    },
+    {
+      "id": "1760623979966",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "54",
+      "phoneNumber": "54",
+      "email": "p@gmail.com",
+      "userName": "ew",
+      "password": "12"
+    }
+  ],
+  "login_data": [
+    {
+      "id": "1760623979966",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "54",
+      "phoneNumber": "54",
+      "email": "p@gmail.com",
+      "userName": "ew",
+      "password": "12"
+    },
+    {
+      "id": "1760623979966",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "54",
+      "phoneNumber": "54",
+      "email": "p@gmail.com",
+      "userName": "ew",
+      "password": "12"
+    },
+    {
+      "id": "1760623979966",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "54",
+      "phoneNumber": "54",
+      "email": "p@gmail.com",
+      "userName": "ew",
+      "password": "12"
+    },
+    {
+      "id": "1760623979966",
+      "firstName": "Zaruhi",
+      "lastName": "Sahakyan",
+      "age": "54",
+      "phoneNumber": "54",
+      "email": "p@gmail.com",
+      "userName": "ew",
+      "password": "12"
+    }
+  ]
+}
